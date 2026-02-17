@@ -1,0 +1,3 @@
+[submodule "IMPLICIT-CELL-SURFACES"]
+	path = IMPLICIT-CELL-SURFACES
+	url = https://github.com/MIAGroupUT/IMPLICIT-CELL-SURFACES.git
